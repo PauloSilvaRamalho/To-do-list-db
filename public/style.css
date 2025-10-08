@@ -1,32 +1,64 @@
 body{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Palatino"  Arial;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
     background-color: #000000;
     margin: 0;
+    background-image: url("./planoFundo.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.escudo{
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    position: absolute;
+    top: 10%;
+    left: 89.3%;
+}
+
+.valstrax{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    position: absolute;
+    top: 5%;
+    left: 1%;
+}
+
+.necrozma{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    position: absolute;
+    top: 75%;
+    left: 0.05%;
 }
 
 .container{
     background-color: white;
+    background-image: url("./nebulosa.jpeg");
+    background-position: center center;
+    background-size: cover;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 0 100px rgb(255, 145, 0);
+    box-shadow: 0 0 100px rgb(252, 175, 34);
     width: 300px;
 }
 
 h1{
     text-align: center;
+    -webkit-text-stroke-width: 1px ;
+    -webkit-text-stroke-color: #240088;
 }
 
 .input-container{
     display: flex;
     margin-bottom: 20px;
-}
-
-selector {
-    background-image: url();
 }
 
 input{
@@ -39,7 +71,7 @@ input{
 button{
     padding: 10px;
     border: none;
-    background: #b15000;
+    background: #fca119;
     color: white;
     cursor: pointer;
     border-radius: 4px;
@@ -47,7 +79,7 @@ button{
 }
 
 button:hover{
-    background: #6b0000;
+    background: #ffae00;
 }
 
 ul{
